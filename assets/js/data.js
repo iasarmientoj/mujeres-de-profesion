@@ -19,6 +19,7 @@ MDP.site = {
   researchSources: "",      // URL de fuentes (si es distinto al PDF)
   bookOrderUrl: "",         // formulario / tienda para pedir el libro
   contactEmail: "",         // correo de contacto del proyecto
+  whatsapp: "",             // número con indicativo, sin + ni espacios: 573001234567
   spotifyShow: ""           // URL del programa en Spotify
 };
 
@@ -72,6 +73,7 @@ MDP.preventa = {
     nombre: "entry.1164993366",
     correo: "entry.1490336266",
     whatsapp: "entry.2037583735",
+    cantidad: "entry.542186247",       // respuesta corta o numérica en el formulario de Google
     /* Para el envío. Si algún día quitas estas preguntas del
        formulario de Google, deja el valor vacío y el campo
        desaparece solo del modal. */
@@ -89,7 +91,8 @@ MDP.preventa = {
     "Te contactamos por WhatsApp o correo para confirmar la entrega"
   ],
   gracias: "Gracias. Te escribiremos muy pronto para coordinar el pago y el envío de tu ejemplar.",
-  graciasPago: "Ya guardamos tus datos. Falta un paso: completa el pago de $ 100.000 —envío incluido— y te confirmamos el despacho por WhatsApp.",
+  graciasPago: "Ya guardamos tus datos. Falta un paso: completa el pago de {total} —envío incluido— y te confirmamos el despacho por WhatsApp.",
+  cantidadNota: "¿Necesitas más de {max} libros? Escríbenos por {whatsapp} o haz dos compras aparte.",
   tituloPago: "Ahora realiza el pago",
   aviso: "Usamos tu nombre, correo y WhatsApp únicamente para contactarte sobre el libro.",
 
@@ -130,7 +133,18 @@ MDP.preventa = {
 MDP.pago = {
   activa: true,
   pasarela: "Mercado Pago",
-  link: "https://mpago.li/1rEMrg9",
+  /* Un link de Mercado Pago por cantidad de libros, todos de monto
+     fijo y con IVA exento. La cantidad máxima que se ofrece en el
+     formulario es la mayor que tenga link: deja "" en las que aún no
+     existan y ese número no aparece. */
+  unitario: 100000,
+  links: {
+    1: "https://mpago.li/1rEMrg9",
+    2: "",
+    3: "",
+    4: "",
+    5: ""
+  },
   /* Link de monto fijo ($ 100.000, "Fotolibro Mujeres de Profesión").
      Si algún día cambia el precio hay que crear un link nuevo en
      Mercado Pago y pegarlo aquí. El de monto abierto de respaldo
@@ -138,7 +152,7 @@ MDP.pago = {
      pon montoAbierto en true para que se muestre la instrucción. */
   montoAbierto: false,
   instruccion: "En Mercado Pago escribe el monto $ 100.000 y, en la descripción, tu nombre completo.",
-  valor: "$ 100.000 COP · envío incluido",
+  valor: "{total} COP · envío incluido",
   boton: "Pagar con Mercado Pago",
   titular: "Pueblo Villano S.A.S.",
   nota: "El cobro aparece a nombre de Pueblo Villano S.A.S., la editorial que publica el fotolibro. El pago se hace dentro de Mercado Pago: no almacenamos ningún dato de tu tarjeta.",
