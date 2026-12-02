@@ -90,6 +90,7 @@
         </a>
         <nav class="nav" aria-label="Principal">${links}</nav>
         <div class="header-tools">
+          ${MDP.preventa && MDP.preventa.activa ? `<button class="nav-buy" data-order="cabecera"><span class="l-full">Compra el libro</span><span class="l-short">Comprar</span></button>` : ""}
           <a class="album-pill" href="${R("album/")}" title="Tu álbum de momentos">${I.album}<span class="lbl">Álbum</span><span data-album-count>0/40</span></a>
           <button class="burger" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
         </div>

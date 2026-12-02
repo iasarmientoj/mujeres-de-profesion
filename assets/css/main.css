@@ -202,6 +202,21 @@ strong, b { font-weight: 600; }
 }
 .album-pill:hover { background: var(--ink); color: #fff; border-color: var(--ink); }
 .album-pill svg { width: 18px; height: 18px; }
+.nav-buy {
+  display: inline-flex; align-items: center; height: 38px; padding: 0 18px;
+  background: var(--ink); color: #fff; border: 1px solid var(--ink);
+  font-size: 12px; letter-spacing: .12em; font-weight: 600; text-transform: uppercase; white-space: nowrap;
+  transition: background .3s, color .3s, border-color .3s;
+}
+.nav-buy:hover { background: var(--gold-ink); border-color: var(--gold-ink); }
+.nav-buy .l-short { display: none; }
+.site-header.invert:not(.scrolled) .nav-buy { background: #fff; color: var(--ink); border-color: #fff; }
+.site-header.invert:not(.scrolled) .nav-buy:hover { background: transparent; color: #fff; }
+@media (max-width: 520px) {
+  .nav-buy { padding: 0 12px; }
+  .nav-buy .l-full { display: none; }
+  .nav-buy .l-short { display: inline; }
+}
 .album-pill.bump { animation: bump .7s var(--ease); }
 @keyframes bump { 0%{transform:scale(1)} 30%{transform:scale(1.14)} 100%{transform:scale(1)} }
 
