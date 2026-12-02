@@ -19,7 +19,7 @@ MDP.site = {
   researchSources: "",      // URL de fuentes (si es distinto al PDF)
   bookOrderUrl: "",         // formulario / tienda para pedir el libro
   contactEmail: "",         // correo de contacto del proyecto
-  whatsapp: "",             // número con indicativo, sin + ni espacios: 573001234567
+  whatsapp: "573057001648",   // número con indicativo, sin + ni espacios: 573001234567
   spotifyShow: ""           // URL del programa en Spotify
 };
 
@@ -140,10 +140,10 @@ MDP.pago = {
   unitario: 100000,
   links: {
     1: "https://mpago.li/1rEMrg9",
-    2: "",
-    3: "",
-    4: "",
-    5: ""
+    2: "https://mpago.li/2VqcXzj",
+    3: "https://mpago.li/2nfMBf1",
+    4: "https://mpago.li/22Tu4c5",
+    5: "https://mpago.li/1NJLC8S"
   },
   /* Link de monto fijo ($ 100.000, "Fotolibro Mujeres de Profesión").
      Si algún día cambia el precio hay que crear un link nuevo en
